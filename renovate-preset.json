@@ -11,6 +11,6 @@
     // default is "fix" for dependencies, "chore" for devDependencies
     ":semanticCommitTypeAll(chore)"
   ],
-  "minimumReleaseAge": "2d",
+  "minimumReleaseAge": "3d",
   "semanticCommits": "enabled"
 }
